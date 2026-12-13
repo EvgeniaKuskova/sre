@@ -24,3 +24,5 @@ k8s/00-secret.yaml
 # --- Логи ---
 *.log
 logs/
+
+дз11
